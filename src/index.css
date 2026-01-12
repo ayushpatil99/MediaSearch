@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+#bottom{
+    background: linear-gradient(transparent, black);
+}
+
+#heading{
+    font-family: 'Pacifico',cursive;
+}
